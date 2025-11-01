@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Textures - A-Frame School</title>
+    <meta name="description" content="Textures - A-Frame School">
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      <a-assets>
+        <a-asset-item id="palmTree" src="https://cdn.glitch.global/e39b1c21-49d4-4cc8-a4b8-e83b2914166a/polysoup.stl.obj?v=1744143602821">
+        </a-asset-item>
+      </a-assets>
+      <a-obj-model src="#palmTree" position= "2.984 -0.106 -0.159" rotation= "-90 0 0" scale= "0.05 0.05 0.05" color= "green"></a-obj-model>
+
+      <a-sky src="https://cdn.glitch.me/e39b1c21-49d4-4cc8-a4b8-e83b2914166a/UnrealSummerWorld.jpg?v=1744145994581"></a-sky>
+
+      <a-sphere src="https://cdn.glitch.global/e39b1c21-49d4-4cc8-a4b8-e83b2914166a/AdobeStock_196259221.jpeg?v=1744146496893" radius="0.5" position="0.014 2.274 -6.015" scale= "2 1.5 2"></a-sphere>
+      <a-cone src="https://cdn.glitch.com/b870d9ec-1139-44f9-b462-223e4a2c74e7%2Fcone.jpg?v=1490308535937" height="2" radius-top="0.1" position="0 1 -6" rotation= "180 0 0"></a-cone>
+
+
+      <a-light type="ambient" color="#445451"></a-light>
+      <a-light type="point" intensity="2" position="2 4 4"></a-light>
+    </a-scene>
+  </body>
+</html>
